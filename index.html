@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Buyung Mas Putra — Pusat Granit & Keramik Estetik</title>
+    <title>Paton Jaya — Pusat Granit & Keramik Estetik</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Plus Jakarta Sans & Space Grotesk -->
@@ -87,10 +87,10 @@
             <!-- Brand Logo -->
             <a href="#" class="flex items-center gap-2.5 group">
                 <div class="w-9 h-9 rounded-full bg-stone-900 text-stone-50 flex items-center justify-center font-display font-bold text-lg group-hover:bg-clay transition-colors duration-300">
-                    B
+                    P
                 </div>
                 <div class="leading-tight">
-                    <span class="font-display font-bold text-base sm:text-lg tracking-tight block">Buyung Mas Putra</span>
+                    <span class="font-display font-bold text-base sm:text-lg tracking-tight block">Paton Jaya</span>
                     <span class="text-[10px] uppercase tracking-widest text-stone-500 hidden sm:block">Granit & Keramik Murah</span>
                 </div>
             </a>
@@ -105,9 +105,6 @@
 
             <!-- CTA Button -->
             <div class="flex items-center gap-2">
-                <button onclick="openAdminModal()" class="p-2.5 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-800 transition-all" title="Ganti Foto Katalog (Upload dari Galeri)">
-                    <i data-lucide="image-plus" class="w-4 h-4"></i>
-                </button>
                 <button onclick="openCartModal()" class="relative p-2.5 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-800 transition-all" aria-label="Keranjang">
                     <i data-lucide="shopping-bag" class="w-4 h-4"></i>
                     <span id="cart-badge" class="hidden absolute -top-1 -right-1 w-4 h-4 rounded-full bg-clay text-white text-[10px] font-bold flex items-center justify-center">0</span>
@@ -137,7 +134,7 @@
                 </h1>
                 
                 <p class="text-stone-600 text-base sm:text-lg max-w-lg leading-relaxed">
-                    Koleksi granit tile, keramik motif marmer, terrazzo, hingga batu alam minimalis dari <strong>Toko Buyung Mas Putra</strong>. Kualitas premium dengan harga ramah di kantong.
+                    Koleksi granit tile, keramik motif marmer, terrazzo, hingga batu alam minimalis dari <strong>Toko Paton Jaya</strong>. Kualitas premium dengan harga ramah di kantong.
                 </p>
 
                 <div class="flex flex-wrap items-center gap-3 pt-2">
@@ -312,7 +309,7 @@
                 <div>
                     <h3 class="font-display text-xl font-bold mb-2">Harga Jujur & Bersaing</h3>
                     <p class="text-stone-400 text-sm leading-relaxed">
-                        Belanja satuan maupun partai proyek tetap dapat harga terbaik langsung dari Toko Buyung Mas Putra.
+                        Belanja satuan maupun partai proyek tetap dapat harga terbaik langsung dari Toko Paton Jaya.
                     </p>
                 </div>
             </div>
@@ -343,11 +340,11 @@
                     </a>
                 </div>
                 <div>
-                    <h3 class="font-display text-xl font-bold mb-1">Toko Buyung Mas Putra</h3>
+                    <h3 class="font-display text-xl font-bold mb-1">Toko Paton Jaya</h3>
                     <p class="text-stone-700 text-xs leading-relaxed mb-3">
                         Buka Setiap Hari: 08.00 – 17.00 WIB.<br>Siap melayani pengambilan langsung maupun pesanan online.
                     </p>
-                    <button onclick="chatWhatsApp('Halo Admin Buyung Mas Putra, boleh share lokasi Google Maps tokonya?')" 
+                    <button onclick="chatWhatsApp('Halo Admin Paton Jaya, boleh share lokasi Google Maps tokonya?')" 
                             class="text-xs font-bold underline underline-offset-4 text-stone-900 hover:text-clay">
                         Minta Share Lokasi Toko →
                     </button>
@@ -360,7 +357,7 @@
     <footer class="border-t border-stone-200 bg-white py-10 px-4 sm:px-8">
         <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500">
             <div class="flex items-center gap-2">
-                <span class="font-display font-bold text-stone-900 text-sm">Buyung Mas Putra</span>
+                <span class="font-display font-bold text-stone-900 text-sm">Paton Jaya</span>
                 <span>• Pusat Granit & Keramik Murah</span>
             </div>
             <div class="flex items-center gap-6">
@@ -392,55 +389,6 @@
         </div>
     </div>
 
-    <!-- Modal Upload Foto Asli Toko (Dari HP/Laptop) -->
-    <div id="admin-modal" class="fixed inset-0 z-50 hidden bg-stone-900/60 backdrop-blur-sm flex items-center justify-center p-4">
-        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-stone-200 space-y-5 max-h-[90vh] overflow-y-auto">
-            <div class="flex items-center justify-between border-b border-stone-100 pb-4">
-                <div>
-                    <h3 class="font-display font-bold text-lg text-stone-900">Pasang Foto Asli Toko</h3>
-                    <p class="text-xs text-stone-500">Pilih foto keramik/granit dari galeri HP atau komputer Anda</p>
-                </div>
-                <button onclick="closeAdminModal()" class="p-2 rounded-full hover:bg-stone-100">
-                    <i data-lucide="x" class="w-4 h-4"></i>
-                </button>
-            </div>
-
-            <div class="space-y-4 text-xs">
-                <div>
-                    <label class="block font-semibold text-stone-700 mb-1.5">1. Pilih Slot Foto yang Ingin Diganti</label>
-                    <select id="admin-target-slot" class="w-full px-3.5 py-2.5 rounded-xl bg-stone-50 border border-stone-300 font-medium">
-                        <option value="hero">Foto Utama Halaman Depan (Hero)</option>
-                        <option value="1">Produk 1: Nero Marquina Gold</option>
-                        <option value="2">Produk 2: Venice Terrazzo Sand</option>
-                        <option value="3">Produk 3: Nordic Oak Wood</option>
-                        <option value="4">Produk 4: Statuario Pure White</option>
-                        <option value="5">Produk 5: Subway Bevel Sage</option>
-                        <option value="6">Produk 6: Cement Industrial Grey</option>
-                    </select>
-                </div>
-
-                <div>
-                    <label class="block font-semibold text-stone-700 mb-1.5">2. Upload Foto dari Galeri (JPG / PNG)</label>
-                    <input type="file" id="admin-file-input" accept="image/*" onchange="handleImageUpload(event)"
-                           class="w-full text-xs text-stone-600 file:mr-3 file:py-2.5 file:px-4 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-stone-900 file:text-white hover:file:bg-clay cursor-pointer border border-stone-200 rounded-xl p-1.5">
-                </div>
-
-                <div class="p-3.5 rounded-2xl bg-amber-50 border border-amber-200/80 text-amber-900 leading-relaxed">
-                    <strong>Info:</strong> Karena Facebook memblokir penarikan gambar otomatis ke website luar, Anda cukup simpan foto dari halaman Facebook <em>Buyung Mas Putra</em> lalu unggah di sini untuk langsung melihat tampilannya.
-                </div>
-            </div>
-
-            <div class="pt-2 flex justify-end gap-2">
-                <button onclick="resetCustomImages()" class="px-4 py-2.5 rounded-full text-xs font-medium text-stone-500 hover:bg-stone-100">
-                    Reset Default
-                </button>
-                <button onclick="closeAdminModal()" class="bg-stone-900 text-white px-6 py-2.5 rounded-full text-xs font-semibold">
-                    Selesai
-                </button>
-            </div>
-        </div>
-    </div>
-
     <!-- Custom Toast Notification (No alert()) -->
     <div id="toast" class="fixed bottom-6 right-6 z-50 translate-y-20 opacity-0 transition-all duration-300 bg-stone-900 text-white px-5 py-3 rounded-full text-xs font-medium shadow-xl flex items-center gap-2">
         <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
@@ -451,7 +399,7 @@
         // Initialize Lucide Icons
         lucide.createIcons();
 
-        // Nomor WhatsApp Toko (Silakan ganti dengan nomor WA asli Buyung Mas Putra)
+        // Nomor WhatsApp Toko (Silakan ganti dengan nomor WA asli Paton Jaya)
         const STORE_WA_NUMBER = "6281234567890";
 
         // Data Produk Katalog
@@ -548,7 +496,7 @@
                         <button onclick="addToCart(${item.id})" class="flex-1 bg-stone-100 hover:bg-stone-900 hover:text-white text-stone-900 py-2.5 rounded-xl text-xs font-semibold transition-colors">
                             + Simpan Pilihan
                         </button>
-                        <button onclick="chatWhatsApp('Halo Toko Buyung Mas Putra, saya tertarik dengan motif *${item.name}* (${item.size}). Apakah stoknya ready?')" 
+                        <button onclick="chatWhatsApp('Halo Toko Paton Jaya, saya tertarik dengan motif *${item.name}* (${item.size}). Apakah stoknya ready?')" 
                                 class="p-2.5 rounded-xl border border-stone-200 hover:border-clay hover:text-clay transition-colors" title="Tanya via WA">
                             <i data-lucide="message-circle" class="w-4 h-4"></i>
                         </button>
@@ -588,7 +536,7 @@
             const boxes = document.getElementById('btn-box-count').innerText;
             const sizeSelect = document.getElementById('calc-size');
             const sizeText = sizeSelect.options[sizeSelect.selectedIndex].text;
-            const msg = `Halo Buyung Mas Putra, saya hitung kebutuhan keramik/granit sekitar *${boxes} dus* ukuran *${sizeText}*. Boleh info motif yang ready dan harganya?`;
+            const msg = `Halo Paton Jaya, saya hitung kebutuhan keramik/granit sekitar *${boxes} dus* ukuran *${sizeText}*. Boleh info motif yang ready dan harganya?`;
             chatWhatsApp(msg);
         }
 
@@ -644,11 +592,11 @@
 
         function checkoutCartWA() {
             if (cart.length === 0) {
-                chatWhatsApp("Halo Buyung Mas Putra, saya mau tanya katalog granit & keramik terbaru.");
+                chatWhatsApp("Halo Paton Jaya, saya mau tanya katalog granit & keramik terbaru.");
                 return;
             }
             const itemsText = cart.map((item, i) => `${i + 1}. ${item.name} (${item.size})`).join('%0A');
-            const msg = `Halo Toko Buyung Mas Putra, saya tertarik dengan beberapa motif berikut:%0A${itemsText}%0A%0AMohon info ketersediaan stoknya ya.`;
+            const msg = `Halo Toko Paton Jaya, saya tertarik dengan beberapa motif berikut:%0A${itemsText}%0A%0AMohon info ketersediaan stoknya ya.`;
             window.open(`https://wa.me/${STORE_WA_NUMBER}?text=${msg}`, '_blank');
         }
 
@@ -665,58 +613,6 @@
             }, 2600);
         }
 
-        // Fitur Ganti Foto Katalog dari Galeri Lokal
-        function openAdminModal() {
-            document.getElementById('admin-modal').classList.remove('hidden');
-        }
-
-        function closeAdminModal() {
-            document.getElementById('admin-modal').classList.add('hidden');
-        }
-
-        function handleImageUpload(event) {
-            const file = event.target.files[0];
-            if (!file) return;
-
-            const target = document.getElementById('admin-target-slot').value;
-            const reader = new FileReader();
-
-            reader.onload = function(e) {
-                const imgData = e.target.result;
-                if (target === 'hero') {
-                    document.getElementById('hero-parallax-img').src = imgData;
-                    localStorage.setItem('bmp_hero_img', imgData);
-                } else {
-                    const prodId = parseInt(target);
-                    const prod = products.find(p => p.id === prodId);
-                    if (prod) {
-                        prod.img = imgData;
-                        localStorage.setItem(`bmp_prod_${prodId}`, imgData);
-                        renderProducts();
-                    }
-                }
-                showToast('Foto berhasil dipasang ke website!');
-            };
-            reader.readAsDataURL(file);
-        }
-
-        function loadSavedImages() {
-            const savedHero = localStorage.getItem('bmp_hero_img');
-            if (savedHero) {
-                document.getElementById('hero-parallax-img').src = savedHero;
-            }
-            products.forEach(p => {
-                const savedProd = localStorage.getItem(`bmp_prod_${p.id}`);
-                if (savedProd) p.img = savedProd;
-            });
-        }
-
-        function resetCustomImages() {
-            localStorage.removeItem('bmp_hero_img');
-            products.forEach(p => localStorage.removeItem(`bmp_prod_${p.id}`));
-            location.reload();
-        }
-
         // Subtle Mouse & Scroll Parallax on Hero Image
         window.addEventListener('scroll', () => {
             const scrolled = window.scrollY;
@@ -727,7 +623,6 @@
         });
 
         // Initial Render
-        loadSavedImages();
         renderProducts();
         calculateTiles();
     </script>
